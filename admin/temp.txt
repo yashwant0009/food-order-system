@@ -1,0 +1,168 @@
+
+Get responses tailored to you
+
+Log in to get answers based on saved chats, plus create images and upload files.
+
+
+Log in
+Excellent! 🎉 Your customer module is finished.
+
+Now we start the Admin Order Management module.
+
+The next page will be:
+
+Admin → View All Orders
+Admin will be able to:
+
+See all customer orders
+
+See customer name
+
+See total amount
+
+See payment method
+
+See order status
+
+Open order details
+
+Change order status
+
+Step 1: Create admin orders folder
+Create:
+
+C:\XAMPP\htdocs\online_food_ordering\admin\orders
+Inside it create:
+
+admin/orders/index.php
+Step 2: Before coding, check your admin structure
+Tell me your current admin folder looks like which one:
+
+Option A
+
+online_food_ordering
+│
+├── admin
+│   ├── index.php
+│   ├── dashboard.php
+│   └── ...
+or
+
+Option B
+
+online_food_ordering
+│
+├── pages
+├── admin.php
+├── dashboard.php
+Also tell me:
+
+Do you already have an admin login working?
+
+What is your admin session variable?
+
+Example:
+
+$_SESSION['admin_id']
+or
+
+$_SESSION['admin']
+I need this so the admin pages connect correctly with your existing login system.
+
+After that I'll give you the complete copy-paste admin order management files.
+
+
+optiuon b
+
+Perfect. You are using Option B:
+
+online_food_ordering
+│
+├── pages
+├── admin.php
+├── dashboard.php
+Now we need to connect the admin order system with your existing structure.
+
+Before I give the admin order pages, I need one small detail:
+
+Open your admin login file (probably admin.php or admin-login.php) and tell me what session variable it creates after login.
+
+Look for something like:
+
+$_SESSION['admin_id']
+or:
+
+$_SESSION['admin']
+or:
+
+$_SESSION['user_id']
+Send me that line.
+
+Then I will create:
+
+✅ admin-orders.php (view all orders)
+✅ admin-order-details.php (view customer order items)
+✅ update-order-status.php (change Pending → Preparing → Out for Delivery → Delivered)
+
+using your exact admin login system.
+
+
+online_food_ordering /login.php exists 
+and 
+online_food_ordering /admin/login.php 
+
+tow are exists 
+
+Perfect. You have two login systems:
+
+online_food_ordering/login.php
+➡️ Customer login
+
+and
+
+online_food_ordering/admin/login.php
+➡️ Admin login
+
+Now we need to check the admin session variable.
+
+Open:
+
+C:\XAMPP\htdocs\online_food_ordering\admin\login.php
+Find the part after successful login. It will look similar to:
+
+$_SESSION['something'] = $something;
+Example:
+
+$_SESSION['admin_id'] = $admin['admin_id'];
+or:
+
+$_SESSION['admin'] = true;
+Send me only that small login success part (around 10-15 lines).
+
+After that I will create the admin pages:
+
+admin/orders.php
+
+View all orders
+
+admin/order-details.php
+
+View order items
+
+admin/update-order-status.php
+
+Update:
+
+Pending
+
+Preparing
+
+Out for Delivery
+
+Delivered
+
+Then your full ordering system will be complete.
+
+
+
+Voice

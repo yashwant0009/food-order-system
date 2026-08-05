@@ -1,0 +1,49 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* ================= HERO ================= */
+
+.hero-section{
+
+    height:90vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.60),rgba(0,0,0,.60)),
+    url("../images/hero.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.hero-section h1{
+
+    font-size:60px;
+
+}
+
+.hero-section p{
+
+    font-size:22px;
+
+}
+
+.btn{
+
+    border-radius:50px;
+
+}
